@@ -1,6 +1,6 @@
 # Hi, I'm Ashley
 
-I'm a CRM and lifecycle marketer, and a qualified osteopath, based near London. I build AI systems that take the repetitive work out of running a health business. These include scheduled Claude Code agents, marketing automations and small data tools.
+I work in AI implementation, CRM and marketing, and I'm a qualified osteopath based near London. I build AI systems that take the repetitive work out of running a health business. These include scheduled Claude Code agents, marketing automations and small data tools.
 
 Everything here was built for my own business, Precision Wellbeing, and then rebuilt with example data so it's safe to share.
 
