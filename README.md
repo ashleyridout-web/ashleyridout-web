@@ -15,9 +15,9 @@ Everything here was built for my own business, Precision Wellbeing, and then reb
 | Project | What it shows |
 | --- | --- |
 | [AI systems portfolio](https://ashleyridout-web.github.io/ai-systems-portfolio/) | Process maps and case studies of the systems I run day to day |
-| CRM Lab *(coming soon)* | A CRM simulator with nine levels of segmentation, journey and reporting tasks |
-| SQL Lab *(coming soon)* | A SQL trainer with 68 tasks on CRM-style data |
-| Claude agents and skills *(coming soon)* | The agents and skills behind my weekly finance, growth and planning runs |
+| [CRM Lab](https://github.com/ashleyridout-web/crm-lab) | A CRM and lifecycle simulator. Run a fictional brand's email and retention programme week by week ([try it](https://ashleyridout-web.github.io/crm-lab/)) |
+| [SQL Lab](https://github.com/ashleyridout-web/sql-lab) | A SQL trainer with 68 tasks on CRM-style data ([try it](https://ashleyridout-web.github.io/sql-lab/)) |
+| [Claude agents and skills](https://github.com/ashleyridout-web/claude-agents) | The scheduled agents behind my weekly finance, growth and planning runs, and the AI council that reviews their work |
 
 ## Tools I use
 
